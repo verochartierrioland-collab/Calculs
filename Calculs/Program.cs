@@ -16,6 +16,7 @@ namespace Calculs
             int reponse = 0; // saisie de la réponse de l'utilisateur
             string choix; // saisie du choix de l'utilsiateur
             bool correct; // mémorise si la saisie est un entier
+         
 
             // boucle sur le menu
             choix = "1";
@@ -26,13 +27,14 @@ namespace Calculs
                 Console.WriteLine("Multiplication ................. 2");
                 Console.WriteLine("Quitter ........................ 0");
                 Console.Write("Choix :                          ");
+                val1 = rand.Next(1, 10);
+                val2 = rand.Next(1, 10);
                 choix = Console.ReadLine();
                 // traitement des choix
                 switch (choix)
                 {
+               
                     case "1": // addition
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
@@ -60,8 +62,6 @@ namespace Calculs
                         }
                         break;
                     case "2": // multiplication
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
