@@ -55,6 +55,7 @@ namespace Calculs
                         if (reponse == solution)
                         {
                             Console.WriteLine("Bravo !");
+                            Console.WriteLine("Maintenant vous pouvez vous abonner pour plus de fun");
                         }
                         else
                         {
@@ -82,6 +83,7 @@ namespace Calculs
                         if (reponse == solution)
                         {
                             Console.WriteLine("Bravo !");
+                            Console.WriteLine("Maintenant vous pouvez vous abonner pour plus de fun");
                         }
                         else
                         {
